@@ -1,12 +1,11 @@
 # 🎄 Advent of Cyber 2026 – My Write-ups
 
-Hi, I'm [Your Name] 👋 I'm working towards my first role as a **SOC analyst**, and this repo is where I'm documenting every day of [TryHackMe's Advent of Cyber 2026](https://tryhackme.com).
+👋 I'm working towards a role as a **SOC analyst**, and this repo is where I'm documenting every day of [TryHackMe's Advent of Cyber 2026](https://tryhackme.com).
 
 I've done Advent of Cyber before and always enjoyed it. This year I'm writing it all up publicly to show how I approach each challenge: what I tried, what went wrong and what finally clicked.
 
-**Certifications:** BTL1 · ISC² CC · CompTIA IT Fundamentals
+**Certifications:** BTL1 · ISC² CC 
 
-**Connect with me:** (https://www.linkedin.com/in/sarah-heseltine-flynn-96b84558/))
 
 ---
 
